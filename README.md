@@ -206,6 +206,7 @@ Headless lists worth bookmarking: [dhamaniasad/HeadlessBrowsers](https://github.
 Pages become markdown or JSON. Selectors become prompts. Still verify the output — models invent fields.
 
 - [Firecrawl](https://www.firecrawl.dev) — Site-to-markdown / structured extract API. Popular RAG front door.
+- [GimmePage](https://gimmepage.com/) — Fetches a known public page as Markdown, HTML, text, or structured JSON over a paid REST API or hosted MCP server.
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) — Open-source LLM-friendly crawler. Self-hostable.
 - [ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai) — Graph of LLM extractors. "Describe it in English."
 - [Stagehand](https://github.com/browserbase/stagehand) — Natural-language browser control on Playwright.
