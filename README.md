@@ -129,6 +129,7 @@ The request layer. Prefer HTTP/2, connection pooling, and timeout discipline.
 - [Cheerio](https://github.com/cheeriojs/cheerio) — jQuery-shaped parser for Node. No browser, very fast.
 - [jsdom](https://github.com/jsdom/jsdom) — Full DOM in Node when Cheerio is not enough.
 - [linkedom](https://github.com/WebReflection/linkedom) — Lightweight DOM for workers and scrapers.
+- [FolioSift](https://github.com/TeamNinja999/FolioSift) — Extract main text from saved HTML using a Python library or CLI with no runtime dependencies.
 - [trafilatura](https://github.com/adbar/trafilatura) — Article and main-content extraction. Excellent boilerplate killer.
 - [readability](https://github.com/mozilla/readability) — Mozilla's reader-mode algorithm. Ports exist in most languages.
 - [newspaper3k](https://github.com/codelucas/newspaper) — News sites: authors, dates, text, keywords.
