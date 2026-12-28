@@ -211,6 +211,7 @@ Pages become markdown or JSON. Selectors become prompts. Still verify the output
 - [Stagehand](https://github.com/browserbase/stagehand) — Natural-language browser control on Playwright.
 - [browser-use](https://github.com/browser-use/browser-use) — Make websites usable by AI agents.
 - [Jina Reader](https://jina.ai/reader) — `r.jina.ai/<url>` → clean markdown. Dead-simple prototype path.
+- [Siftleaf](https://github.com/chanatunbuilds/siftleaf) — Cleans fetched HTML locally for LLM extraction, preserving table headers, links and metadata in Python and Node.js.
 - [Spider.cloud](https://spider.cloud) — Crawler + LLM extract API.
 
 ---
